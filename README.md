@@ -6,12 +6,12 @@ AIのセミナーに参加して学んだことを、専門用語にはできる
 
 | 日付 | 学んだこと | セミナー | 分野 | X |
 |:--|:--|:--|:--|:--:|
-| 12/23 | **[古いデータベースは、移す前の棚卸しから](./notes/2026-12-23-azure-data-ai-tech-lunch.md)** | 第118回 Azure Data and AI Tech Lunch | `データベース` | 近日 |
-| 12/22 | **[自分のデータだけで学習させると、作り話が増える](./notes/2026-12-22-train-your-own-llm.md)** | How to Train Your Own LLM | `ローカルLLM` | [読む](https://x.com/oTLLAiQjxa2550/status/2136796125306790064) |
-| 12/18 | **[メモ探しは、小さなAIの方が正確だった](./notes/2026-12-18-indie-dev-lt.md)** | 個人開発LT祭 2026年末 | `個人開発` | 近日 |
-| 12/17 | **[AIには、まず「目次」を読ませる](./notes/2026-12-17-ca-data-night-12.md)** | CA DATA NIGHT #12 | `データ活用` | 近日 |
-| 12/16 | **[守らせたいことは、お願いではなく仕組みにする](./notes/2026-12-16-self-running-ai.md)** | 「自走するAI」を業務に組み込む仕組みづくり | `AI駆動開発` | 近日 |
-| 12/14 | **[AIを乗り換えるときは、勘ではなく数字で決める](./notes/2026-12-14-ai-engineering-summit.md)** | AI Engineering Summit Tokyo 2026 | `AIの評価` | 近日 |
+| 12/23 | **[古いデータベースは、移す前の棚卸しから](./notes/2026-12-23-azure-data-ai-tech-lunch.md)** | 第118回 Azure Data and AI Tech Lunch | デ⁠ー⁠タ⁠ベ⁠ー⁠ス | 近⁠日 |
+| 12/22 | **[自分のデータだけで学習させると、作り話が増える](./notes/2026-12-22-train-your-own-llm.md)** | How to Train Your Own LLM | ロ⁠ー⁠カ⁠ル⁠L⁠L⁠M | [読⁠む](https://x.com/oTLLAiQjxa2550/status/2136796125306790064) |
+| 12/18 | **[メモ探しは、小さなAIの方が正確だった](./notes/2026-12-18-indie-dev-lt.md)** | 個人開発LT祭 2026年末 | 個⁠人⁠開⁠発 | 近⁠日 |
+| 12/17 | **[AIには、まず「目次」を読ませる](./notes/2026-12-17-ca-data-night-12.md)** | CA DATA NIGHT #12 | デ⁠ー⁠タ⁠活⁠用 | 近⁠日 |
+| 12/16 | **[守らせたいことは、お願いではなく仕組みにする](./notes/2026-12-16-self-running-ai.md)** | 「自走するAI」を業務に組み込む仕組みづくり | A⁠I⁠駆⁠動⁠開⁠発 | 近⁠日 |
+| 12/14 | **[AIを乗り換えるときは、勘ではなく数字で決める](./notes/2026-12-14-ai-engineering-summit.md)** | AI Engineering Summit Tokyo 2026 | A⁠I⁠の⁠評⁠価 | 近⁠日 |
 
 ## このノートの決まり
 
